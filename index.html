@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .bg {
+            background-color: whitesmoke;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .main {
+            display: grid;
+            gap: 4px;
+            height: 100vh;
+            width: 480px;
+            justify-content: center;
+            align-items: center;
+
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(9, 1fr);
+
+            grid-template-areas:
+                'img1 img1 img2 img3'
+                'img1 img1 img4 img5'
+                'img6 img7 img8 img8'
+                'img9 img10 img8 img8'
+                'img11 img11 img12 img13'
+                'img11 img11 img14 img15'
+                'img16 img17 img18 img18'
+                'img19 img20 img18 img18'
+                'img21 img22 img18 img18';
+        }
+
+        .main>img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            min-height: 0px;
+        }
+
+        .img1 {
+            grid-area: img1;
+        }
+
+        .img2 {
+            grid-area: img2;
+        }
+
+        .img3 {
+            grid-area: img3;
+        }
+
+        .img4 {
+            grid-area: img4;
+        }
+
+        .img5 {
+            grid-area: img5;
+        }
+
+        .img6 {
+            grid-area: img6;
+        }
+
+        .img7 {
+            grid-area: img7;
+        }
+
+        .img8 {
+            grid-area: img8;
+        }
+
+        .img9 {
+            grid-area: img9;
+        }
+
+        .img10 {
+            grid-area: img10;
+        }
+
+        .img11 {
+            grid-area: img11;
+        }
+
+        .img12 {
+            grid-area: img12;
+        }
+
+        .img13 {
+            grid-area: img13;
+        }
+
+        .img14 {
+            grid-area: img14;
+        }
+
+        .img15 {
+            grid-area: img15;
+        }
+
+        .img16 {
+            grid-area: img16;
+        }
+
+        .img17 {
+            grid-area: img17;
+        }
+
+        .img18 {
+            grid-area: img18;
+        }
+
+        .img19 {
+            grid-area: img19;
+        }
+
+        .img20 {
+            grid-area: img20;
+        }
+
+        .img21 {
+            grid-area: img21;
+        }
+
+        .img22 {
+            grid-area: img22;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg">
+        <div class="main">
+            <img src="https://img.magnific.com/free-photo/close-up-camera-tripod-sandy-beach-camera-with-lens_169016-69898.jpg?semt=ais_hybrid&w=740&q=80"
+                alt="" class="img1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcH4d4k_VFsB6mmiLevtaPTQXxIvYit219DUBaOl60Sg&s=10"
+                alt="" class="img2">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdws07wwFk-cVnMQAb2pMccOYm-fiK5-iarfZXGV3VOqi20d2thpNHuLA&s=10"
+                alt="" class="img3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsCRPaQgh5ZdQ5qIU23qW-95ZHG2EAMelsotnO2Tr4dA&s=10"
+                alt="" class="img4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKlzNVb0nhc_FiO_0F4eHcIP6oQDa8OaqVrfSJr6jqdg&s=10"
+                alt="" class="img5">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9ZEhF7YZjn_6XU-NQJOtE_jA__crFpTqkPn5I3CmiuQ&s=10"
+                alt="" class="img6">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7zdCk8eBB6GDQW-3HvWvohZggYK8gbzWyZ0q7Yr7qdA&s=10"
+                alt="" class="img7">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0PkUyYEqEN5P5-0tAkfU0KJ-PGlt36P5NA92eNIe1cQ&s=10"
+                alt="" class="img8">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYt0DGGaVa0myHAOIrzudfjgUsh3oxSQAbvKgaI4MRgg&s=10"
+                alt="" class="img9">
+            <img src="https://th.bing.com/th/id/OIP.5McpyYrAvgywCbNqAaWU8wHaNN?w=132&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                alt="" class="img10">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/048/623/928/small_2x/swallows-in-action-over-flower-field-nature-background-free-photo.jpg"
+                alt="" class="img11">
+            <img src="https://th.bing.com/th/id/OIP.lgTiIioKEI1G4fEHCXj5tAHaEC?w=338&h=184&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                alt="" class="img12">
+            <img src="https://i.pinimg.com/736x/9b/0a/24/9b0a240456f0162dd9e85f201dd972a3.jpg" alt="" class="img13">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.be0MIqTeq9Ic-tBki76ZDwHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                alt="" class="img14">
+            <img src="https://static.vecteezy.com/system/resources/previews/052/704/435/non_2x/cute-black-and-white-puppy-looking-curiously-png.png"
+                alt="" class="img15">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.Bp7-HXl-WPE5w3taULEaKQHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                alt="" class="img16">
+            <img src="https://i.pinimg.com/originals/b8/d0/6d/b8d06d9cea5a9831857e093f3403de37.jpg" alt=""
+                class="img17">
+            <img src="https://wallpaperaccess.com/full/1635203.jpg" alt="" class="img18">
+            <img src="https://www.state.gov/wp-content/uploads/2019/04/Japan-2107x1406.jpg" alt="" class="img19">
+            <img src="https://images.pexels.com/photos/247502/pexels-photo-247502.jpeg?cs=srgb&dl=animal-big-fur-247502.jpg&fm=jpg"
+                alt="" class="img20">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQghqIsc6oUEBV_Q24SwxSoYF29Z-30lnV4zokPmpp4GA&s=10"
+                alt="" class="img21">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYiAMf7DAQkRscg6AIyEBAP9zAPtHJis-dkRKxJfXSeA&s=10"
+                alt="" class="img22">
+            <!img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-TM2l9O4g4B6zo9F2mZBvsIlDg_SJW-SULjekxwn2_A&s=10"
+                alt="" class="img22">
+        </div>
+    </div>
+</body>
+
+</html>
